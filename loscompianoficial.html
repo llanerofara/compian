@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Compián - Enlaces Oficiales</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts: Bebas Neue, Montserrat, Cinzel Decorative -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel+Decorative:wght@700;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom Font Definitions */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #080705;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .font-bebas {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .font-cinzel {
+            font-family: 'Cinzel Decorative', serif;
+        }
+
+        /* Diagonal Moving Pattern Background */
+        .bg-pattern-container {
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url('icon.png');
+            background-repeat: repeat;
+            background-size: 110px 110px;
+            opacity: 0.04;
+            filter: invert(1) brightness(2) drop-shadow(0 0 2px rgba(234, 179, 8, 0.4));
+            animation: diagonalMove 40s linear infinite;
+        }
+
+        @keyframes diagonalMove {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(220px, 220px);
+            }
+        }
+
+        /* Ultra-Smooth Glowing Backlight Behind Artists Photo */
+        .glow-aura {
+            position: absolute;
+            top: 35%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            filter: blur(75px);
+            z-index: 1;
+            pointer-events: none;
+            background: radial-gradient(
+                circle, 
+                rgba(234, 179, 8, 0.28) 0%, 
+                rgba(212, 175, 55, 0.14) 40%, 
+                rgba(180, 83, 9, 0.05) 70%, 
+                rgba(0, 0, 0, 0) 100%
+            );
+            animation: pulseGlowUltraSmooth 8s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+        }
+
+        @keyframes pulseGlowUltraSmooth {
+            0% {
+                transform: translate(-50%, -50%) scale(0.92);
+                opacity: 0.55;
+                filter: blur(70px);
+                background: radial-gradient(
+                    circle, 
+                    rgba(234, 179, 8, 0.22) 0%, 
+                    rgba(202, 138, 4, 0.10) 45%, 
+                    rgba(0, 0, 0, 0) 80%
+                );
+            }
+            50% {
+                opacity: 0.8;
+                filter: blur(80px);
+            }
+            100% {
+                transform: translate(-50%, -50%) scale(1.15);
+                opacity: 0.95;
+                filter: blur(90px);
+                background: radial-gradient(
+                    circle, 
+                    rgba(250, 204, 21, 0.32) 0%, 
+                    rgba(217, 119, 6, 0.16) 50%, 
+                    rgba(0, 0, 0, 0) 85%
+                );
+            }
+        }
+
+        /* Masked Fade Gradient for Photo */
+        .artist-photo-container {
+            position: relative;
+            z-index: 2;
+            -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 55%, rgba(0,0,0,0) 95%);
+            mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 55%, rgba(0,0,0,0) 95%);
+            animation: slideUpPhoto 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes slideUpPhoto {
+            0% {
+                opacity: 0;
+                transform: translateY(70px) scale(0.95);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Sequential Fade In for Main Logo */
+        .main-logo-anim {
+            opacity: 0;
+            animation: fadeInLogo 1s ease-out 0.9s forwards;
+            filter: invert(1) drop-shadow(0 0 12px rgba(234, 179, 8, 0.35));
+        }
+
+        @keyframes fadeInLogo {
+            0% {
+                opacity: 0;
+                transform: translateY(20px) scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Sequential Button Stagger Animations */
+        .link-button {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUpBtn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(234, 179, 8, 0.25);
+            background: rgba(20, 20, 22, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        /* Stagger Delays for Buttons */
+        .link-button:nth-child(1) { animation-delay: 1.2s; }
+        .link-button:nth-child(2) { animation-delay: 1.35s; }
+        .link-button:nth-child(3) { animation-delay: 1.5s; }
+        .link-button:nth-child(4) { animation-delay: 1.65s; }
+        .link-button:nth-child(5) { animation-delay: 1.8s; }
+        .link-button:nth-child(6) { animation-delay: 1.95s; }
+        .link-button:nth-child(7) { animation-delay: 2.1s; }
+
+        @keyframes fadeInUpBtn {
+            0% {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Button Hover Effects */
+        .link-button:hover {
+            transform: translateY(-4px) scale(1.02);
+            border-color: rgba(250, 204, 21, 0.8);
+            box-shadow: 0 10px 25px -5px rgba(234, 179, 8, 0.35), 0 0 15px rgba(250, 204, 21, 0.2);
+            background: linear-gradient(135deg, rgba(35, 30, 20, 0.85) 0%, rgba(20, 20, 22, 0.9) 100%);
+        }
+
+        /* Shine Reflection Effect on Buttons */
+        .link-button::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 50%;
+            height: 200%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: rotate(25deg);
+            transition: all 0.6s ease;
+        }
+
+        .link-button:hover::after {
+            left: 130%;
+        }
+
+        /* Subtitle Fade In */
+        .subtitle-anim {
+            opacity: 0;
+            animation: fadeInSimple 0.8s ease-out 1.1s forwards;
+        }
+
+        @keyframes fadeInSimple {
+            to { opacity: 1; }
+        }
+
+        /* Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #fef08a 0%, #eab308 50%, #ca8a04 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-start relative px-4 py-8">
+
+    <!-- Subtle Moving Background Grid/Logo Pattern -->
+    <div class="bg-pattern-container"></div>
+
+    <!-- Main Container (Linktree Style Width) -->
+    <div class="w-full max-w-md mx-auto flex flex-col items-center relative z-10 my-auto">
+
+        <!-- Top Artist Image Section with Ultra-Smooth Radial Glow Loop -->
+        <div class="relative w-full flex justify-center items-center">
+            <!-- Backlight Glow Animation (Soft breathing aura) -->
+            <div class="glow-aura"></div>
+
+            <!-- Subject Photo Container with Bottom Fade Mask -->
+            <div class="artist-photo-container w-72 sm:w-80 max-w-full">
+                <img src="foto1.png" alt="Los Compián" class="w-full h-auto object-cover drop-shadow-2xl">
+            </div>
+        </div>
+
+        <!-- Main Logo Section ("LOS COMPIAN") positioned right over the photo mask fade boundary -->
+        <div class="w-full text-center px-4 -mt-24 sm:-mt-28 relative z-20">
+            <img src="logo.png" alt="Los Compian Logo" class="main-logo-anim w-72 sm:w-80 mx-auto h-auto object-contain">
+            
+            <p class="subtitle-anim font-bebas text-lg tracking-widest text-amber-400/90 mt-1 uppercase font-extrabold">
+                <span class="text-white">Música Norteña</span> <span class="mx-1 text-amber-500">•</span> Sitio Oficial
+            </p>
+        </div>
+
+        <!-- Links Container -->
+        <div class="w-full space-y-3.5 mt-3 px-1">
+
+            <!-- Spotify Link -->
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-green-500/20 flex items-center justify-center text-green-400 group-hover:bg-green-500 group-hover:text-black transition-colors duration-300">
+                        <i class="fa-brands fa-spotify text-2xl"></i>
+                    </div>
+                    <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-white group-hover:text-amber-300">Spotify</span>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 group-hover:bg-amber-400 group-hover:text-black transition-all">Escuchar</span>
+            </a>
+
+            <!-- Apple Music Link -->
+            <a href="https://music.apple.com" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-rose-500/20 flex items-center justify-center text-rose-400 group-hover:bg-rose-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-brands fa-apple text-2xl"></i>
+                    </div>
+                    <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-white group-hover:text-amber-300">Apple Music</span>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 group-hover:bg-amber-400 group-hover:text-black transition-all">Escuchar</span>
+            </a>
+
+            <!-- YouTube Channel -->
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-red-600/20 flex items-center justify-center text-red-500 group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-brands fa-youtube text-2xl"></i>
+                    </div>
+                    <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-white group-hover:text-amber-300">YouTube Video Oficiales</span>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 group-hover:bg-amber-400 group-hover:text-black transition-all">Ver Más</span>
+            </a>
+
+            <!-- Instagram Link -->
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-pink-500/20 flex items-center justify-center text-pink-400 group-hover:bg-gradient-to-tr group-hover:from-amber-500 group-hover:via-rose-500 group-hover:to-purple-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-brands fa-instagram text-2xl"></i>
+                    </div>
+                    <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-white group-hover:text-amber-300">Instagram</span>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 group-hover:bg-amber-400 group-hover:text-black transition-all">Seguir</span>
+            </a>
+
+            <!-- Facebook Page -->
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-blue-600/20 flex items-center justify-center text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-brands fa-facebook-f text-2xl"></i>
+                    </div>
+                    <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-white group-hover:text-amber-300">Facebook Oficial</span>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 group-hover:bg-amber-400 group-hover:text-black transition-all">Seguir</span>
+            </a>
+
+            <!-- TikTok Link -->
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-neutral-800 flex items-center justify-center text-cyan-400 group-hover:bg-white group-hover:text-black transition-colors duration-300">
+                        <i class="fa-brands fa-tiktok text-2xl"></i>
+                    </div>
+                    <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-white group-hover:text-amber-300">TikTok</span>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/30 group-hover:bg-amber-400 group-hover:text-black transition-all">Ver Videos</span>
+            </a>
+
+            <!-- WhatsApp Contract / Bookings -->
+            <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" 
+               class="link-button group flex items-center justify-between w-full p-4 rounded-xl shadow-lg bg-gradient-to-r from-emerald-950/60 to-black/80 border-emerald-500/40 hover:border-emerald-400">
+                <div class="flex items-center space-x-4">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-500 group-hover:text-black transition-colors duration-300">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    </div>
+                    <div class="flex flex-col text-left">
+                        <span class="font-bold text-base sm:text-lg tracking-wider font-bebas text-emerald-300 group-hover:text-emerald-200">Contrataciones y Eventos</span>
+                        <span class="text-[10px] text-emerald-400/80 tracking-widest uppercase font-semibold">Atención Inmediata</span>
+                    </div>
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 group-hover:bg-emerald-400 group-hover:text-black transition-all">Contactar</span>
+            </a>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-8 mb-4 text-center text-xs text-neutral-500 font-medium tracking-wider">
+            <p>© <span id="year"></span> <span class="font-bold text-amber-500">LOS COMPIAN</span>. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Set dynamic copyright year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
